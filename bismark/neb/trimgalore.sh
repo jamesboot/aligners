@@ -6,17 +6,7 @@
 
 # SECTION 1: EDIT HERE
 
-##### Set queue options
-#$ -M e.wozniak@qmul.ac.uk				# Add your email address
-#$ -m bes
-#$ -cwd
-#$ -V
-#$ -pe smp 6
-#$ -l h_rt=240:0:0
-#$ -l h_vmem=8G
-#$ -N TrimGalore_EW-11187								# Add traceable name
-#$ -j y
-#####
+# Job settings (cores, memory, time, array size): see README.md
 
 source /data/WHRI-GenomeCentre/shares/Projects_RandD/GC-EW-11187/Analysis/Bismark/Human/config.txt
 

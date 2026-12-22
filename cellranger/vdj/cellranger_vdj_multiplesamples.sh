@@ -6,15 +6,7 @@
 
 #### SECTION 1 - Set queue options
 
-#$ -M j.boot@qmul.ac.uk                     # Add your email
-#$ -m bes                                   # Request email notifications
-#$ -pe smp 4                               # Request xx cores
-#$ -cwd                                     # Set to current working directory
-#$ -l h_vmem=8G                            # Request xxG RAM
-#$ -l h_rt=100:0:0                          # Request xx hours run time 
-#$ -N cellranger-vdj                        # Name the job
-#$ -t 1-3                                   # Set -t to number of array tasks to run - change this based on number of samples
-#$ -j y                                     # Join standard error / log stream
+# Job settings (cores, memory, time, array size): see README.md
 
 #### SECTION 2 - Load the module 
 

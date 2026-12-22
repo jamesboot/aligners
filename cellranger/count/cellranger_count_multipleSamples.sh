@@ -2,16 +2,7 @@
 
 #### SECTION 1 - Set queue options
 
-#$ -N cellranger-count            # Name the job
-#$ -M j.boot@qmul.ac.uk           # Add your email
-#$ -m bes                         # Request email notifications
-#$ -cwd                           # Set to current working directory
-#$ -j y                           # Join standard error / log stream
-#$ -pe smp 4                      # Request 4 cores (so far no cellranger count jobs have exceeded 25G, thus 4 cores 8G should be fine)
-#$ -l h_vmem=8G                   # Request 8G RAM
-#$ -l owned                       # Ask to use our dedicated node
-#$ -l h_rt=240:00:00              # Request max run time - this does not impact queue time greatly 
-#$ -t 1-4                         # Set -t to number of array tasks to run - change this based on number of samples
+# Job settings (cores, memory, time, array size): see README.md
 
 
 #### SECTION 2 - Load the module

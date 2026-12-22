@@ -6,14 +6,7 @@
 # BWA index may need to be prepared before running this script
 
 ##### SECTION 1 - Set queue options
-#$ -cwd
-#$ -pe smp 6
-#$ -l h_rt=240:00:00
-#$ -l h_vmem=30G
-#$ -l highmem
-#$ -N bwa_mem_MinION
-#$ -j y
-#$ -t 1-96
+# Job settings (cores, memory, time, array size): see README.md
 #####
 
 ## SECTION 2 - define some parameters

@@ -8,14 +8,7 @@
 # https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/3.0/using/aggregate
 
 #### SECTION 1 - Set queue options
-#$ -M j.boot@qmul.ac.uk                             # Change to your email id
-#$ -m bes                                           # Request email notifications
-#$ -cwd                                             # Set to current working directory
-#$ -pe smp 10                                       # Request xx cores
-#$ -l h_rt=96:00:00                                 # Request xx running time
-#$ -l h_vmem=10G                                    # Request xx memory
-#$ -N Cellranger_aggr                               # Set name for job
-#$ -j y                                             # Join standard error/output stream
+# Job settings (cores, memory, time, array size): see README.md
 ####
 
 #### SECTION 2 - Load the module

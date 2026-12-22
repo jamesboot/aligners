@@ -1,12 +1,6 @@
 #!/bin/bash
 
-# Set queue options
-#$ -cwd														# Set the working directory for the job to current directory
-#$ -pe smp 4												# Request 4 cores
-#$ -l h_vmem=8G										# Request 8GB RAM
-#$ -j y															# Join stdout and stderr - standard output and standard error stream
-#$ -l h_rt=240:00:00									# Request max hrs runtime
-#$ -t 1-48														# Threading option - this should match the number of samples 
+# Job settings (cores, memory, time, array size): see README.md
 
 # Edit here:
 # DIR should be the directory containing fastq files (merge runs or lanes before if needed)

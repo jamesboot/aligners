@@ -2,16 +2,7 @@
 
 ##Running cellranger-arc mkfastq to demultiplex raw sequence data (.bcl) into fastq files for downstream analysis. 
 
-##### Set queue options
-#$ -M e.wozniak@qmul.ac.uk
-#$ -m bes
-#$ -cwd  
-#$ -pe smp 4 
-#$ -l h_rt=40:0:0
-#$ -l h_vmem=10G   
-#$ -N arc_mkfastq-atac
-#$ -j y
-#####
+# Job settings (cores, memory, time, array size): see README.md
 
 ### load the module ## 
 module load cellranger-arc

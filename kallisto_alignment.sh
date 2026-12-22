@@ -1,10 +1,5 @@
 #!/bin/bash
-#$ -cwd						          # Set working directory to current directory
-#$ -pe smp 4			        	# Request 4 cores
-#$ -l h_vmem=8G		      		# Reuqest 8GB RAM
-#$ -j y						          # Join stdout and stderr - standard output and standard error stream
-#$ -l h_rt=24:00:00	    		# Request 24 hours run time
-#$ -t 1-48			         		# Number of arrays to run - match to number of samples
+# Job settings (cores, memory, time, array size): see README.md
 
 INPUT_ARGS=$(sed -n "${SGE_TASK_ID}p" parameters_kallisto.txt)
 READS1=$(echo $INPUT_ARGS | cut -d : -f 1)

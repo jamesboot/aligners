@@ -5,17 +5,7 @@
 #### SECTION 1 - Set queue options
 
 ## for setting up the que and running the code instant use the following que options 
-##### Set queue options
-#$ -M j.boot@qmul.ac.uk
-#$ -m bes
-#$ -cwd
-#$ -pe smp 4
-#$ -l h_rt=40:0:0
-#$ -l h_vmem=8G
-#$ -N GC-WL-9932_multi
-#$ -j y
-#$ -t 1-2                                                               # Set -t to number of array tasks to run - change this based on number of samples
-#####
+# Job settings (cores, memory, time, array size): see README.md
 
 #### SECTION 2 - Load the module
 module load cellranger

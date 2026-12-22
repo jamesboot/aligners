@@ -1,13 +1,6 @@
 #!/bin/bash
 
-#$ -M j.boot@qmul.ac.uk
-#$ -m bes
-#$ -cwd
-#$ -j y
-#$ -pe smp 2
-#$ -l h_rt=01:00:00
-#$ -l h_vmem=2G
-#$ -N cellranger_mkgtf
+# Job settings (cores, memory, time, array size): see README.md
 
 # Load module
 module load cellranger

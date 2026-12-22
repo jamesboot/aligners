@@ -6,15 +6,7 @@
 
 # SECTION 1: EDIT HERE
 
-##### Set queue options
-#$ -cwd
-#$ -j y
-#$ -pe smp 6
-#$ -l h_rt=240:0:0
-#$ -l h_vmem=8G
-#$ -N bismarkTest_GC-AS-10657					# Add traceable name
-#$ -t 1-48													# Edit for the number of samples running (1-N)
-#####
+# Job settings (cores, memory, time, array size): see README.md
 
 # SECTION 2: EDIT HERE
 # Add config file path

@@ -1,16 +1,6 @@
 #!/bin/bash
 
-##### Set queue options
-#$ -M j.boot@qmul.ac.uk               # Email address
-#$ -m bes                             # Send email
-#$ -cwd
-#$ -pe smp 8                          # Cores
-#$ -l h_vmem=16G                      # Memory
-#$ -l h_rt=240:00:00                   # Running time
-#$ -N BWA_Human_align                 # Rename this
-#$ -j y
-#$ -t 1-20                            # Set -t to number of array tasks to run - change this based on number of samples
-#####
+# Job settings (cores, memory, time, array size): see README.md
 
 # Use a parameters file to specify information about each array task e.g. directory of sample reads 1 and 2
 # See bwa_params.txt file in the github repository as an example
