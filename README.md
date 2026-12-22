@@ -4,7 +4,7 @@ Scripts for running any type of alignment
 
 ## Running the QMUL scripts
 
-35 scripts here were written for QMUL's HPC (Apocrita), which used the SGE scheduler. Their SGE headers have been removed, and the settings they asked for are in the table below. Module names and `/data/...` paths are still QMUL's, so change those before running.
+The 35 scripts below were written for QMUL's HPC (Apocrita), which used the SGE scheduler. Their SGE headers have been removed, and the settings they asked for are in the table. Module names and `/data/...` paths are still QMUL's, so change those before running.
 
 Some scripts read variables that SGE used to set. Without them they will fail or do the wrong thing, so set the ones listed for that script:
 
@@ -28,18 +28,18 @@ Memory is the total for the job: SGE asked for it per core, SLURM's `--mem` does
 | STAR_index.sh | 8 | 256G (high-memory queue) | 06:00:00 | - | `NSLOTS` |
 | bismark/amplicon/1.collectFiles.sh | 1 | 1G | - | - | - |
 | bismark/amplicon/2.bismark.sh | 6 | 48G | 240:00:00 | 1-14 | `NSLOTS`, `SGE_TASK_ID` |
-| bismark/amplicon/3.methylextract.sh | 9 | 67.5G | 240:00:00 | 1-14 | `NSLOTS`, `SGE_TASK_ID` |
+| bismark/amplicon/3.methylextract.sh | 9 | 68G | 240:00:00 | 1-14 | `NSLOTS`, `SGE_TASK_ID` |
 | bismark/amplicon/4.collateSub.sh | 1 | 8G | 01:00:00 | - | - |
 | bismark/bismark_genome_preparation.sh | 2 | 20G | 240:00:00 | - | - |
 | bismark/diagenode/UMITools.sh | 4 | 32G | 240:00:00 | 1-48 | `SGE_TASK_ID` |
 | bismark/diagenode/bismark.sh | 6 | 48G | 240:00:00 | 1-48 | `NSLOTS`, `SGE_TASK_ID` |
 | bismark/diagenode/collectFiles.sh | 1 | 1G | - | - | - |
 | bismark/diagenode/dedup.sh | 4 | 32G | 240:00:00 | 1-48 | `SGE_TASK_ID` |
-| bismark/diagenode/methylextract.sh | 9 | 67.5G | 240:00:00 | 1-48 | `NSLOTS`, `SGE_TASK_ID` |
+| bismark/diagenode/methylextract.sh | 9 | 68G | 240:00:00 | 1-48 | `NSLOTS`, `SGE_TASK_ID` |
 | bismark/diagenode/trimgalore.sh | 6 | 48G | 240:00:00 | - | `NSLOTS` |
 | bismark/neb/bismark.sh | 6 | 48G | 240:00:00 | 1-4 | `NSLOTS`, `SGE_TASK_ID` |
 | bismark/neb/collectFiles.sh | 1 | 1G | - | - | - |
-| bismark/neb/methylextract.sh | 9 | 67.5G | 240:00:00 | 1-4 | `NSLOTS`, `SGE_TASK_ID` |
+| bismark/neb/methylextract.sh | 9 | 68G | 240:00:00 | 1-4 | `NSLOTS`, `SGE_TASK_ID` |
 | bismark/neb/trimgalore.sh | 6 | 48G | 240:00:00 | - | - |
 | bwa_index.sh | 8 | 128G | 240:00:00 | - | - |
 | bwa_mem.sh | 8 | 128G | 240:00:00 | 1-20 | `NSLOTS`, `SGE_TASK_ID` |
