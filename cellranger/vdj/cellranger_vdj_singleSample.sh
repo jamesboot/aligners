@@ -1,6 +1,6 @@
 #!/bin/bash 
 
-# Script was written by James Boot j.boot@qmul.ac.uk 
+# Script was written by James Boot 
 # This script run VDJ analysis on one 10X single cell sample
 
 #### SECTION 1 - Set queue options
@@ -17,6 +17,6 @@ module load cellranger
 # Set --sample to the sample name 
 
 cellranger vdj --id=EP3D-wetfail-count-3chem \
-                 --fastqs=/data/WHRI-GenomeCentre/shares/Projects/NGS_Projects/10x_Chromium/Milligan_Deborah/GC-DAM-8057/Analysis/cellranger_3.0.1_scripts/GC-DAM-8057/outs/fastq_path/HWK3LBGX9/ \
+                 --fastqs=/path/to/project/Analysis/cellranger_3.0.1_scripts/PROJECT/outs/fastq_path/HWK3LBGX9/ \
                  --reference=/data/WHRI-GenomeCentre/Genome/cellranger_5.0_references/human/vdj_ref/refdata-cellranger-vdj-GRCh38-alts-ensembl-5.0.0/ \
                  --sample=EP3D-repeat

@@ -1,6 +1,6 @@
 #!/bin/sh
 
-# Created by Hothri Moka, and then editted by James Boot - j.boot@qmul.ac.uk on 07/01/22
+# Created by Hothri Moka, and then editted by James Boot on 07/01/22
 # This script is used to run the alignment tool called bwa_mem for fastq files generated with guppy basecaller. 
 # The sequence files are generated from Oxford Nanopore sequencer called MinION 
 # BWA index may need to be prepared before running this script

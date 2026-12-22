@@ -14,9 +14,9 @@ module load bcl2fastq2
 ## --id is the name of the folder that will be created by cellranger mkfastq ##
 ## --run is the full path to the sequencing run folder ##
 ## --csv is the full path to the .csv file containing sample and index information
-cellranger mkfastq --id=GC-AB-9124_fastq_full \
-                   --run=/data/WHRI-GenomeCentre/shares/Projects/NGS_Projects/10x_Chromium/Biddle_Adrian/GC-AB-9124/Data/210205_NS500784_0753_AHGJY5BGXH \
-                   --csv=/data/WHRI-GenomeCentre/shares/Projects/NGS_Projects/10x_Chromium/Biddle_Adrian/GC-AB-9124/Analysis/GC-AB-9124-simple.csv
+cellranger mkfastq --id=PROJECT_fastq_full \
+                   --run=/path/to/project/Data/210205_NS500784_0753_AHGJY5BGXH \
+                   --csv=/path/to/project/Analysis/PROJECT-simple.csv
                     
                     
                     

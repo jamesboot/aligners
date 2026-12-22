@@ -9,7 +9,7 @@
 # Job settings (cores, memory, time, array size): see README.md
 
 # SECTION 2: EDIT HERE
-source /data/WHRI-GenomeCentre/shares/Projects/NGS_Projects/DNA_Sequencing/Elliot_Ashleigh/GC-AE-10407/Analysis/config.txt
+source /path/to/project/Analysis/config.txt
 
 # SECTION 3: 
 OUTPUT_DIR=${ANALYSISDIR}/bismark

@@ -14,7 +14,7 @@
 #SBATCH --array=1-5
 
 # Specify inputs here
-PROJDIR=/nemo/stp/babs/working/bootj/projects/morisn/konstantina.angoura/ka916
+PROJDIR=/path/to/project
 OUTDIR=${PROJDIR}/data/cellranger-arc
 LOOKUP_FILE=libraries_lookup.csv
 REF=/nemo/stp/babs/reference/Genomics/10x/10x_arc/refdata-cellranger-arc-mm10-2020-A-2.0.0

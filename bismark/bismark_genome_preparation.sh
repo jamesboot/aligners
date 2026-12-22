@@ -12,7 +12,7 @@
 # Progress is sent to stdout and can be captured to a log.
 # A new directory is made 'Bisulfite_Genome' in the same directory as GENOME_DIR.
 
-GENOME_DIR=/data/WHRI-GenomeCentre/data/bismark/GC-VSN-8611
+GENOME_DIR=/data/WHRI-GenomeCentre/data/bismark/PROJECT
 
 module load bowtie2/2.3.2
 module load bismark/0.19.0
