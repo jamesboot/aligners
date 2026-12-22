@@ -10,15 +10,7 @@
 
 # SECTION 1: EDIT HERE
 
-##### Set queue options
-#$ -M j.boot@qmul.ac.uk
-#$ -m bes
-#$ -cwd
-#$ -l h_vmem=1G
-##$ -l h_rt=1:0:0
-#$ -N collectFiles
-#$ -j y
-#####
+# Job settings (cores, memory, time, array size): see README.md
 
 source /data/WHRI-GenomeCentre/shares/Projects/NGS_Projects/DNA_Sequencing/Sharples_Adam/GC-AS-10657/Analysis/4.collectFiles/config.txt
 

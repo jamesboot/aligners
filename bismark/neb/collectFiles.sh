@@ -10,16 +10,7 @@
 
 # SECTION 1: EDIT HERE
 
-##### Set queue options
-#$ -M e.wozniak@qmul.ac.uk
-#$ -m bes
-#$ -cwd
-#$ -V
-#$ -l h_vmem=1G
-##$ -l h_rt=1:0:0
-#$ -N collectFiles
-#$ -j y
-#####
+# Job settings (cores, memory, time, array size): see README.md
 
 source /data/WHRI-GenomeCentre/shares/Projects_RandD/GC-EW-11187/Analysis/Bismark/Human/config.txt
 

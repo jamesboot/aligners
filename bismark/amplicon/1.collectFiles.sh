@@ -10,16 +10,7 @@
 
 # SECTION 1: EDIT HERE
 
-##### Set queue options
-#$ -M j.boot@qmul.ac.uk
-#$ -m bes
-#$ -cwd
-#$ -V
-#$ -l h_vmem=1G
-##$ -l h_rt=1:0:0
-#$ -N collectFiles
-#$ -j y
-#####
+# Job settings (cores, memory, time, array size): see README.md
 
 source /data/WHRI-GenomeCentre/shares/Projects/NGS_Projects/DNA_Sequencing/Elliot_Ashleigh/GC-AE-10407/Analysis/config.txt
 

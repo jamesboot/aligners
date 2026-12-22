@@ -4,14 +4,7 @@
 # This script run VDJ analysis on one 10X single cell sample
 
 #### SECTION 1 - Set queue options
-#$ -M h.moka@qmul.ac.uk                # Add your email 
-#$ -m bes                              # Request email notifications
-#$ -cwd                                # Set to current working directory
-#$ -pe smp 10                          # Request xx cores
-#$ -l h_rt=70:0:0                      # Request xx running time
-#$ -l h_vmem=10G                       # Request xx memory
-#$ -N cellranger_vdj                   # Name the job
-#$ -j y                                # Join standard error/output stream
+# Job settings (cores, memory, time, array size): see README.md
 ####
 
 #### SECTION 2 - Load the module 

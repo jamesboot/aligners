@@ -6,15 +6,7 @@
 
 # SECTION 1: EDIT HERE
 
-##### Set queue options
-#$ -cwd
-#$ -j y
-#$ -pe smp 9
-#$ -l h_rt=240:0:0
-#$ -l h_vmem=7.5G
-#$ -N methylextract					# Add traceable name
-#$ -t 1-14					# Edit for the number of samples running (1-N)
-#####
+# Job settings (cores, memory, time, array size): see README.md
 
 # SECTION 2: EDIT HERE
 source /data/WHRI-GenomeCentre/shares/Projects/NGS_Projects/DNA_Sequencing/Elliot_Ashleigh/GC-AE-10407/Analysis/config.txt

@@ -2,16 +2,7 @@
 
 ## Running cellranger count for feature barcode samples
 
-#### Set queue options
-#$ -M e.wozniak@qmul.ac.uk			# Add your email
-#$ -m bes					# Request email notifications
-#$ -cwd						# Set to current working directory
-#$ -pe smp 8					# Request xx cores
-#$ -l h_rt=100:0:0				# Request xx running time
-#$ -l h_vmem=10G				# Request xx memory
-#$ -N count-FB					# Name the job
-#$ -j y						# Join standard error / log stream
-####
+# Job settings (cores, memory, time, array size): see README.md
 
 ## Load the module 
 module load cellranger

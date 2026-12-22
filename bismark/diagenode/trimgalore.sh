@@ -6,16 +6,7 @@
 
 # Edit here
 
-##### Set queue options
-#$ -M j.boot@qmul.ac.uk				# Add your email address
-#$ -m bes
-#$ -cwd
-#$ -pe smp 6
-#$ -l h_rt=240:0:0
-#$ -l h_vmem=8G
-#$ -N TrimGalore_GC-AS-10657								# Add traceable name
-#$ -j y
-#####
+# Job settings (cores, memory, time, array size): see README.md
 
 # Edit here!
 # Specify config file location
