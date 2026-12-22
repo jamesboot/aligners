@@ -1,0 +1,15 @@
+# Settings for one RRBS analysis. Copy this into the analysis folder and edit it there.
+
+# Library kit: neb or diagenode
+#   neb        read 1 and read 2; no UMIs
+#   diagenode  read 1 and read 3, with the UMI in read 2; adds steps 1 and 5, and aligns with --pbat
+KIT=neb
+
+# Folder of FASTQ files. Subfolders are searched too, except in step 1.
+FASTQDIR=/path/to/fastq
+
+# Folder for the results
+ANALYSISDIR=/path/to/analysis
+
+# Folder with the bismark-converted genome (see ../bismark_genome_preparation.sh)
+GENOME_DIR=/path/to/bismark/genome
