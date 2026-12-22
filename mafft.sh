@@ -13,7 +13,7 @@
 ml MAFFT/7.505-GCC-11.3.0-with-extensions
 
 # Define inputs and outputs
-PROJECT_DIR=/nemo/stp/babs/working/bootj/projects/bauerd/ciaran.gilbride/oc43_homology
+PROJECT_DIR=/path/to/project
 INPUT_FASTA=${PROJECT_DIR}/sequences.fasta
 OUTPUT_FASTA=${PROJECT_DIR}/aligned_sequences.fasta
 

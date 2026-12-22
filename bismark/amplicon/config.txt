@@ -5,11 +5,11 @@
 
 # Fastq directory: Parent directory containing all the fastq files needed for this analysis - can just be the sequencing folder
 # The fastq files can be in multiple subdirectories beneath this
-FASTQDIR=/data/WHRI-GenomeCentre/shares/Projects/NGS_Projects/DNA_Sequencing/Elliot_Ashleigh/GC-AE-10407/Data/240308_M00527_0316_000000000-DN92V/Alignment_1/20240309_080441/Fastq
+FASTQDIR=/path/to/project/Data/240308_M00527_0316_000000000-DN92V/Alignment_1/20240309_080441/Fastq
 
 # Analysis directory: Directory to perform analysis in
 # This file should be contained in this directory
-ANALYSISDIR=/data/WHRI-GenomeCentre/shares/Projects/NGS_Projects/DNA_Sequencing/Elliot_Ashleigh/GC-AE-10407/Analysis
+ANALYSISDIR=/path/to/project/Analysis
 
 # Genome Directory:  Directory containing the bismark converted genome to use for this analysis.
 # Currently two options, mm10 and hg19

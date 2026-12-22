@@ -1,7 +1,7 @@
 #!/bin/bash 
 
 # Running cellranger for aggregating multiple GEM wells with cellranger aggr 
-# This script is written by Hothri Moka h.moka@qmul.ac.uk 
+# This script is written by Hothri Moka 
 # This script takes a .csv file as an input and runs aggr analysis on cellranger count generated output files
 # Before running this script create a .csv file 
 # For more information about creating a .csv file please check the website link below
@@ -20,6 +20,6 @@ module load cellranger
 # Set --csv to the file path where .csv file is located - see example in Github repository
 # Set --normalized to mapped (default) or to none
 
-cellranger aggr --id=GC-AN-9192-Aggr \
-                --csv=/data/WHRI-GenomeCentre/shares/Projects/NGS_Projects/10x_Chromium/Naeem_Arifa/GC-AN-9192/Analysis/aggr.csv \
+cellranger aggr --id=PROJECT-Aggr \
+                --csv=/path/to/project/Analysis/aggr.csv \
                 --normalize=mapped

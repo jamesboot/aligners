@@ -1,5 +1,5 @@
 #!/bin/bash 
-# This script was written by James Boot j.boot@qmul.ac.uk. 
+# This script was written by James Boot 
 # This script run vdj analysis for multiple samples from cellranger
 
 ## THIS SCRIPT IS STILL UNDER DEVELOPMENT AND NEEDS TESTING

@@ -12,7 +12,7 @@
 
 # Job settings (cores, memory, time, array size): see README.md
 
-source /data/WHRI-GenomeCentre/shares/Projects/NGS_Projects/DNA_Sequencing/Elliot_Ashleigh/GC-AE-10407/Analysis/config.txt
+source /path/to/project/Analysis/config.txt
 
 # SECTION 2: DO NOT EDIT
 R1LISTFILE=${ANALYSISDIR}/R1_file_list.txt
